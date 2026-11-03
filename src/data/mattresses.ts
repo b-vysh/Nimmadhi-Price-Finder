@@ -305,7 +305,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   },
   {
     "id": "smart-joy-single",
-    "name": "NIM SMART D/JOY",
+    "name": "NIM SMART S/JOY",
       "category": "",
     "sourcePriceList": "SMART-COIR-ECONOMY",
     "sizes": [
@@ -495,7 +495,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   },
   {
     "id": "smart-joy-double",
-    "name": "NIM SMART S/JOY",
+    "name": "NIM SMART D/JOY",
       "category": "",
     "sourcePriceList": "SMART-COIR-ECONOMY",
     "sizes": [
