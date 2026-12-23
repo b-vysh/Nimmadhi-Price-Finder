@@ -680,7 +680,9 @@ const PriceFinder = () => {
             </div>
 
             {/* Results Display */}
-            {currentSize && (
+            {currentSize && (() => {
+              const hasProductCodes = currentSize.thicknessPrices.some((tp) => Boolean(tp.productCode));
+              return (
               <div className="bg-white dark:bg-[#181a43]/40 dark:backdrop-blur-xl dark:border dark:border-[#78ba44]/20 rounded-xl shadow-xl p-4 sm:p-6 mb-6 transition-colors duration-300">
                 <h3 className="text-base sm:text-xl font-bold text-gray-800 dark:text-white mb-3 sm:mb-4">
                   {activeTab === 'protector' ? 'Protector Price' : 'Prices by Thickness'}
@@ -692,6 +694,11 @@ const PriceFinder = () => {
                         <th className="px-3 sm:px-6 py-3 text-left text-xs font-bold text-gray-500 dark:text-[#78ba44] uppercase tracking-wider">
                           {activeTab === 'protector' ? 'Height / Depth' : 'Thickness'}
                         </th>
+                        {hasProductCodes && (
+                          <th className="px-3 sm:px-6 py-3 text-left text-xs font-bold text-gray-500 dark:text-[#78ba44] uppercase tracking-wider">
+                            Code
+                          </th>
+                        )}
                         {discount === 0 && extraDiscounts.length === 0 ? (
                           <th className="px-3 sm:px-6 py-3 text-left text-xs font-bold text-gray-500 dark:text-[#78ba44] uppercase tracking-wider">Price (₹)</th>
                         ) : (
@@ -720,6 +727,17 @@ const PriceFinder = () => {
                             <td className="px-3 sm:px-6 py-3.5 whitespace-nowrap text-sm sm:text-base font-medium text-gray-900 dark:text-gray-200">
                               {tp.thicknessInches}" {activeTab === 'protector' ? 'PRO' : ''}
                             </td>
+                            {hasProductCodes && (
+                              <td className="px-3 sm:px-6 py-3.5 whitespace-nowrap text-sm font-mono">
+                                {tp.productCode ? (
+                                  <span className="px-2 py-0.5 rounded bg-blue-50 text-blue-700 dark:bg-[#78ba44]/15 dark:text-[#78ba44] border border-blue-200/70 dark:border-[#78ba44]/30 font-semibold">
+                                    {tp.productCode}
+                                  </span>
+                                ) : (
+                                  <span className="text-gray-400 dark:text-gray-500">—</span>
+                                )}
+                              </td>
+                            )}
                             {discount === 0 && extraDiscounts.length === 0 ? (
                               <td className="px-3 sm:px-6 py-3.5 whitespace-nowrap text-sm sm:text-base font-bold text-blue-900 dark:text-white">
                                 ₹{tp.price.toLocaleString('en-IN')}
@@ -746,7 +764,8 @@ const PriceFinder = () => {
                   </table>
                 </div>
               </div>
-            )}
+              );
+            })()}
           </>
         )}
       </main>

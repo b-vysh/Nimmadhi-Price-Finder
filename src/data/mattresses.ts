@@ -23,6 +23,7 @@ export interface MattressSize {
 export interface ThicknessPrice {
   thicknessInches: number;
   price: number;
+  productCode?: string;
 }
 
 export interface MattressModel {
@@ -189,11 +190,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 8753
+            "price": 8753,
+            "productCode": "001"
           },
           {
             "thicknessInches": 5,
-            "price": 9004
+            "price": 9004,
+            "productCode": "002"
           }
         ]
       },
@@ -202,11 +205,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 9576
+            "price": 9576,
+            "productCode": "004"
           },
           {
             "thicknessInches": 5,
-            "price": 9940
+            "price": 9940,
+            "productCode": "005"
           }
         ]
       },
@@ -215,11 +220,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 11396
+            "price": 11396,
+            "productCode": "007"
           },
           {
             "thicknessInches": 5,
-            "price": 11627
+            "price": 11627,
+            "productCode": "008"
           }
         ]
       },
@@ -228,7 +235,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 9259
+            "price": 9259,
+            "productCode": "025"
           },
           {
             "thicknessInches": 5,
@@ -241,11 +249,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 9780
+            "price": 9780,
+            "productCode": "010"
           },
           {
             "thicknessInches": 5,
-            "price": 10315
+            "price": 10315,
+            "productCode": "011"
           }
         ]
       },
@@ -254,11 +264,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 11896
+            "price": 11896,
+            "productCode": "013"
           },
           {
             "thicknessInches": 5,
-            "price": 12566
+            "price": 12566,
+            "productCode": "014"
           }
         ]
       },
@@ -267,11 +279,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 13704
+            "price": 13704,
+            "productCode": "016"
           },
           {
             "thicknessInches": 5,
-            "price": 15196
+            "price": 15196,
+            "productCode": "017"
           }
         ]
       },
@@ -280,11 +294,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 16954
+            "price": 16954,
+            "productCode": "019"
           },
           {
             "thicknessInches": 5,
-            "price": 18235
+            "price": 18235,
+            "productCode": "020"
           }
         ]
       },
@@ -293,11 +309,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 17632
+            "price": 17632,
+            "productCode": "022"
           },
           {
             "thicknessInches": 5,
-            "price": 18963
+            "price": 18963,
+            "productCode": "023"
           }
         ]
       }
@@ -306,7 +324,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "smart-joy-single",
     "name": "NIM SMART S/JOY",
-      "category": "",
+    "category": "",
     "sourcePriceList": "SMART-COIR-ECONOMY",
     "sizes": [
       {
@@ -314,11 +332,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 10058
+            "price": 10058,
+            "productCode": "050"
           },
           {
             "thicknessInches": 5,
-            "price": 11070
+            "price": 11070,
+            "productCode": "051"
           }
         ]
       },
@@ -327,11 +347,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 11047
+            "price": 11047,
+            "productCode": "052"
           },
           {
             "thicknessInches": 5,
-            "price": 12237
+            "price": 12237,
+            "productCode": "053"
           }
         ]
       },
@@ -353,11 +375,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 13587
+            "price": 13587,
+            "productCode": "054"
           },
           {
             "thicknessInches": 5,
-            "price": 14963
+            "price": 14963,
+            "productCode": "055"
           }
         ]
       },
@@ -366,11 +390,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 10706
+            "price": 10706,
+            "productCode": "056"
           },
           {
             "thicknessInches": 5,
-            "price": 11657
+            "price": 11657,
+            "productCode": "057"
           }
         ]
       },
@@ -379,11 +405,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 11290
+            "price": 11290,
+            "productCode": "058"
           },
           {
             "thicknessInches": 5,
-            "price": 12582
+            "price": 12582,
+            "productCode": "059"
           }
         ]
       },
@@ -405,11 +433,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 13960
+            "price": 13960,
+            "productCode": "060"
           },
           {
             "thicknessInches": 5,
-            "price": 15423
+            "price": 15423,
+            "productCode": "061"
           }
         ]
       },
@@ -418,11 +448,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 16298
+            "price": 16298,
+            "productCode": "062"
           },
           {
             "thicknessInches": 5,
-            "price": 18249
+            "price": 18249,
+            "productCode": "063"
           }
         ]
       },
@@ -431,11 +463,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 19999
+            "price": 19999,
+            "productCode": "064"
           },
           {
             "thicknessInches": 5,
-            "price": 23056
+            "price": 23056,
+            "productCode": "065"
           }
         ]
       },
@@ -470,11 +504,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 17331
+            "price": 17331,
+            "productCode": "068"
           },
           {
             "thicknessInches": 5,
-            "price": 19985
+            "price": 19985,
+            "productCode": "069"
           }
         ]
       },
@@ -483,11 +519,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 21950
+            "price": 21950,
+            "productCode": "066"
           },
           {
             "thicknessInches": 5,
-            "price": 25307
+            "price": 25307,
+            "productCode": "067"
           }
         ]
       }
@@ -496,7 +534,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "smart-joy-double",
     "name": "NIM SMART D/JOY",
-      "category": "",
+    "category": "",
     "sourcePriceList": "SMART-COIR-ECONOMY",
     "sizes": [
       {
@@ -504,11 +542,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 12573
+            "price": 12573,
+            "productCode": "070"
           },
           {
             "thicknessInches": 5,
-            "price": 13837
+            "price": 13837,
+            "productCode": "071"
           }
         ]
       },
@@ -517,11 +557,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 12958
+            "price": 12958,
+            "productCode": "072"
           },
           {
             "thicknessInches": 5,
-            "price": 14355
+            "price": 14355,
+            "productCode": "073"
           }
         ]
       },
@@ -543,11 +585,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 15937
+            "price": 15937,
+            "productCode": "074"
           },
           {
             "thicknessInches": 5,
-            "price": 17552
+            "price": 17552,
+            "productCode": "075"
           }
         ]
       },
@@ -556,11 +600,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 12418
+            "price": 12418,
+            "productCode": "076"
           },
           {
             "thicknessInches": 5,
-            "price": 13304
+            "price": 13304,
+            "productCode": "077"
           }
         ]
       },
@@ -569,11 +615,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 13243
+            "price": 13243,
+            "productCode": "078"
           },
           {
             "thicknessInches": 5,
-            "price": 14758
+            "price": 14758,
+            "productCode": "079"
           }
         ]
       },
@@ -595,7 +643,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 16375
+            "price": 16375,
+            "productCode": "080"
           },
           {
             "thicknessInches": 5,
@@ -608,11 +657,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 19118
+            "price": 19118,
+            "productCode": "081"
           },
           {
             "thicknessInches": 5,
-            "price": 21406
+            "price": 21406,
+            "productCode": "082"
           }
         ]
       },
@@ -621,11 +672,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 23459
+            "price": 23459,
+            "productCode": "083"
           },
           {
             "thicknessInches": 5,
-            "price": 27045
+            "price": 27045,
+            "productCode": "084"
           }
         ]
       },
@@ -660,11 +713,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 20330
+            "price": 20330,
+            "productCode": "087"
           },
           {
             "thicknessInches": 5,
-            "price": 23443
+            "price": 23443,
+            "productCode": "088"
           }
         ]
       },
@@ -673,11 +728,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 25747
+            "price": 25747,
+            "productCode": "085"
           },
           {
             "thicknessInches": 5,
-            "price": 29686
+            "price": 29686,
+            "productCode": "086"
           }
         ]
       }
@@ -686,7 +743,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "100d-anbu-double",
     "name": "100D D/ANBU",
-      "category": "",
+    "category": "",
     "sourcePriceList": "100D HIGH END",
     "sizes": [
       {
@@ -694,11 +751,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 14287
+            "price": 14287,
+            "productCode": "111"
           },
           {
             "thicknessInches": 6,
-            "price": 15377
+            "price": 15377,
+            "productCode": "112"
           }
         ]
       },
@@ -707,11 +766,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 16287
+            "price": 16287,
+            "productCode": "089"
           },
           {
             "thicknessInches": 6,
-            "price": 17496
+            "price": 17496,
+            "productCode": "090"
           }
         ]
       },
@@ -720,11 +781,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 18274
+            "price": 18274,
+            "productCode": "656"
           },
           {
             "thicknessInches": 6,
-            "price": 19617
+            "price": 19617,
+            "productCode": "657"
           }
         ]
       },
@@ -746,11 +809,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 21097
+            "price": 21097,
+            "productCode": "092"
           },
           {
             "thicknessInches": 6,
-            "price": 22273
+            "price": 22273,
+            "productCode": "093"
           }
         ]
       },
@@ -759,11 +824,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 26038
+            "price": 26038,
+            "productCode": "094"
           },
           {
             "thicknessInches": 6,
-            "price": 27126
+            "price": 27126,
+            "productCode": "095"
           }
         ]
       },
@@ -772,11 +839,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 30025
+            "price": 30025,
+            "productCode": "096"
           },
           {
             "thicknessInches": 6,
-            "price": 31366
+            "price": 31366,
+            "productCode": "659"
           }
         ]
       },
@@ -798,11 +867,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 16588
+            "price": 16588,
+            "productCode": "097"
           },
           {
             "thicknessInches": 6,
-            "price": 17841
+            "price": 17841,
+            "productCode": "098"
           }
         ]
       },
@@ -837,11 +908,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 21503
+            "price": 21503,
+            "productCode": "099"
           },
           {
             "thicknessInches": 6,
-            "price": 22413
+            "price": 22413,
+            "productCode": "100"
           }
         ]
       },
@@ -850,11 +923,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 26536
+            "price": 26536,
+            "productCode": "101"
           },
           {
             "thicknessInches": 6,
-            "price": 27688
+            "price": 27688,
+            "productCode": "102"
           }
         ]
       },
@@ -863,11 +938,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 30626
+            "price": 30626,
+            "productCode": "103"
           },
           {
             "thicknessInches": 6,
-            "price": 32043
+            "price": 32043,
+            "productCode": "104"
           }
         ]
       },
@@ -941,11 +1018,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 27359
+            "price": 27359,
+            "productCode": "107"
           },
           {
             "thicknessInches": 6,
-            "price": 28556
+            "price": 28556,
+            "productCode": "108"
           }
         ]
       },
@@ -954,11 +1033,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 5,
-            "price": 31607
+            "price": 31607,
+            "productCode": "109"
           },
           {
             "thicknessInches": 6,
-            "price": 33077
+            "price": 33077,
+            "productCode": "110"
           }
         ]
       }
@@ -975,7 +1056,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 10815
+            "price": 10815,
+            "productCode": "168"
           }
         ]
       },
@@ -993,7 +1075,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 14421
+            "price": 14421,
+            "productCode": "169"
           }
         ]
       },
@@ -1020,7 +1103,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 11267
+            "price": 11267,
+            "productCode": "170"
           }
         ]
       },
@@ -1038,7 +1122,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 15022
+            "price": 15022,
+            "productCode": "171"
           }
         ]
       },
@@ -1047,7 +1132,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 18778
+            "price": 18778,
+            "productCode": "172"
           }
         ]
       },
@@ -1056,7 +1142,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 22533
+            "price": 22533,
+            "productCode": "173"
           }
         ]
       },
@@ -1092,7 +1179,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 19529
+            "price": 19529,
+            "productCode": "174"
           }
         ]
       },
@@ -1101,7 +1189,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 23434
+            "price": 23434,
+            "productCode": "175"
           }
         ]
       },
@@ -1128,7 +1217,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "prakasam-pocket",
     "name": "NIM PRAKASAM POCKET",
-      "category": "",
+    "category": "",
     "sourcePriceList": "PRAKASAM POCKET",
     "sizes": [
       {
@@ -1136,7 +1225,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 14400
+            "price": 14400,
+            "productCode": "176"
           }
         ]
       },
@@ -1154,7 +1244,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 19200
+            "price": 19200,
+            "productCode": "177"
           }
         ]
       },
@@ -1181,7 +1272,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 15000
+            "price": 15000,
+            "productCode": "178"
           }
         ]
       },
@@ -1199,7 +1291,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 20000
+            "price": 20000,
+            "productCode": "179"
           }
         ]
       },
@@ -1208,7 +1301,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 25000
+            "price": 25000,
+            "productCode": "180"
           }
         ]
       },
@@ -1217,7 +1311,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 30000
+            "price": 30000,
+            "productCode": "181"
           }
         ]
       },
@@ -1253,7 +1348,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 26000
+            "price": 26000,
+            "productCode": "182"
           }
         ]
       },
@@ -1262,7 +1358,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 31200
+            "price": 31200,
+            "productCode": "183"
           }
         ]
       },
@@ -1289,7 +1386,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "magizhchi-std",
     "name": "NIM MAG BONNELL",
-      "category": "",
+    "category": "",
     "sourcePriceList": "MAGIZHCHI BONNELL",
     "sizes": [
       {
@@ -1297,11 +1394,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 16144
+            "price": 16144,
+            "productCode": "237"
           },
           {
             "thicknessInches": 8,
-            "price": 21529
+            "price": 21529,
+            "productCode": "238"
           },
           {
             "thicknessInches": 10,
@@ -1331,11 +1430,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 19032
+            "price": 19032,
+            "productCode": "239"
           },
           {
             "thicknessInches": 8,
-            "price": 25372
+            "price": 25372,
+            "productCode": "240"
           },
           {
             "thicknessInches": 10,
@@ -1348,11 +1449,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 21124
+            "price": 21124,
+            "productCode": "241"
           },
           {
             "thicknessInches": 8,
-            "price": 28170
+            "price": 28170,
+            "productCode": "242"
           },
           {
             "thicknessInches": 10,
@@ -1365,11 +1468,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 25346
+            "price": 25346,
+            "productCode": "243"
           },
           {
             "thicknessInches": 8,
-            "price": 33803
+            "price": 33803,
+            "productCode": "244"
           },
           {
             "thicknessInches": 10,
@@ -1382,11 +1487,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 16575
+            "price": 16575,
+            "productCode": "245"
           },
           {
             "thicknessInches": 8,
-            "price": 22104
+            "price": 22104,
+            "productCode": "246"
           },
           {
             "thicknessInches": 10,
@@ -1416,15 +1523,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 19478
+            "price": 19478,
+            "productCode": "248"
           },
           {
             "thicknessInches": 8,
-            "price": 25973
+            "price": 25973,
+            "productCode": "249"
           },
           {
             "thicknessInches": 10,
-            "price": 32457
+            "price": 32457,
+            "productCode": "247"
           }
         ]
       },
@@ -1433,15 +1543,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 22000
+            "price": 22000,
+            "productCode": "251"
           },
           {
             "thicknessInches": 8,
-            "price": 29346
+            "price": 29346,
+            "productCode": "252"
           },
           {
             "thicknessInches": 10,
-            "price": 36680
+            "price": 36680,
+            "productCode": "250"
           }
         ]
       },
@@ -1450,15 +1563,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 26405
+            "price": 26405,
+            "productCode": "254"
           },
           {
             "thicknessInches": 8,
-            "price": 35202
+            "price": 35202,
+            "productCode": "255"
           },
           {
             "thicknessInches": 10,
-            "price": 44013
+            "price": 44013,
+            "productCode": "253"
           }
         ]
       },
@@ -1467,11 +1583,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 16954
+            "price": 16954,
+            "productCode": "256"
           },
           {
             "thicknessInches": 8,
-            "price": 22601
+            "price": 22601,
+            "productCode": "257"
           },
           {
             "thicknessInches": 10,
@@ -1501,11 +1619,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 19855
+            "price": 19855,
+            "productCode": "258"
           },
           {
             "thicknessInches": 8,
-            "price": 26470
+            "price": 26470,
+            "productCode": "259"
           },
           {
             "thicknessInches": 10,
@@ -1518,11 +1638,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 22889
+            "price": 22889,
+            "productCode": "260"
           },
           {
             "thicknessInches": 8,
-            "price": 30510
+            "price": 30510,
+            "productCode": "261"
           },
           {
             "thicknessInches": 10,
@@ -1535,15 +1657,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 27464
+            "price": 27464,
+            "productCode": "263"
           },
           {
             "thicknessInches": 8,
-            "price": 36614
+            "price": 36614,
+            "productCode": "264"
           },
           {
             "thicknessInches": 10,
-            "price": 45777
+            "price": 45777,
+            "productCode": "262"
           }
         ]
       },
@@ -1586,7 +1711,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "magizhchi-pillow",
     "name": "NIM MAG BONNELL ET",
-      "category": "",
+    "category": "",
     "sourcePriceList": "MAGIZHCHI BONNELL",
     "sizes": [
       {
@@ -1594,11 +1719,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 19393
+            "price": 19393,
+            "productCode": "266"
           },
           {
             "thicknessInches": 8,
-            "price": 25859
+            "price": 25859,
+            "productCode": "267"
           },
           {
             "thicknessInches": 10,
@@ -1628,11 +1755,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 22980
+            "price": 22980,
+            "productCode": "268"
           },
           {
             "thicknessInches": 8,
-            "price": 30631
+            "price": 30631,
+            "productCode": "269"
           },
           {
             "thicknessInches": 10,
@@ -1645,11 +1774,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 27335
+            "price": 27335,
+            "productCode": "270"
           },
           {
             "thicknessInches": 8,
-            "price": 36452
+            "price": 36452,
+            "productCode": "271"
           },
           {
             "thicknessInches": 10,
@@ -1662,11 +1793,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 32803
+            "price": 32803,
+            "productCode": "272"
           },
           {
             "thicknessInches": 8,
-            "price": 43737
+            "price": 43737,
+            "productCode": "273"
           },
           {
             "thicknessInches": 10,
@@ -1679,11 +1812,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 19899
+            "price": 19899,
+            "productCode": "274"
           },
           {
             "thicknessInches": 8,
-            "price": 26528
+            "price": 26528,
+            "productCode": "275"
           },
           {
             "thicknessInches": 10,
@@ -1713,15 +1848,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 23560
+            "price": 23560,
+            "productCode": "277"
           },
           {
             "thicknessInches": 8,
-            "price": 31414
+            "price": 31414,
+            "productCode": "278"
           },
           {
             "thicknessInches": 10,
-            "price": 39267
+            "price": 39267,
+            "productCode": "276"
           }
         ]
       },
@@ -1730,15 +1868,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 28472
+            "price": 28472,
+            "productCode": "280"
           },
           {
             "thicknessInches": 8,
-            "price": 37966
+            "price": 37966,
+            "productCode": "281"
           },
           {
             "thicknessInches": 10,
-            "price": 47462
+            "price": 47462,
+            "productCode": "279"
           }
         ]
       },
@@ -1747,15 +1888,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 34166
+            "price": 34166,
+            "productCode": "283"
           },
           {
             "thicknessInches": 8,
-            "price": 45567
+            "price": 45567,
+            "productCode": "284"
           },
           {
             "thicknessInches": 10,
-            "price": 56956
+            "price": 56956,
+            "productCode": "282"
           }
         ]
       },
@@ -1764,11 +1908,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 20366
+            "price": 20366,
+            "productCode": "285"
           },
           {
             "thicknessInches": 8,
-            "price": 27159
+            "price": 27159,
+            "productCode": "286"
           },
           {
             "thicknessInches": 10,
@@ -1798,11 +1944,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 24115
+            "price": 24115,
+            "productCode": "287"
           },
           {
             "thicknessInches": 8,
-            "price": 32146
+            "price": 32146,
+            "productCode": "288"
           },
           {
             "thicknessInches": 10,
@@ -1815,11 +1963,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 29621
+            "price": 29621,
+            "productCode": "289"
           },
           {
             "thicknessInches": 8,
-            "price": 39494
+            "price": 39494,
+            "productCode": "290"
           },
           {
             "thicknessInches": 10,
@@ -1832,15 +1982,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 35543
+            "price": 35543,
+            "productCode": "292"
           },
           {
             "thicknessInches": 8,
-            "price": 47386
+            "price": 47386,
+            "productCode": "293"
           },
           {
             "thicknessInches": 10,
-            "price": 59229
+            "price": 59229,
+            "productCode": "291"
           }
         ]
       },
@@ -1883,7 +2036,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "magizhchi-euro",
     "name": "NIM MAG BONNELL PT",
-      "category": "",
+    "category": "",
     "sourcePriceList": "MAGIZHCHI BONNELL",
     "sizes": [
       {
@@ -1891,11 +2044,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 19993
+            "price": 19993,
+            "productCode": "294"
           },
           {
             "thicknessInches": 8,
-            "price": 26659
+            "price": 26659,
+            "productCode": "295"
           },
           {
             "thicknessInches": 10,
@@ -1925,11 +2080,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 23691
+            "price": 23691,
+            "productCode": "296"
           },
           {
             "thicknessInches": 8,
-            "price": 31577
+            "price": 31577,
+            "productCode": "297"
           },
           {
             "thicknessInches": 10,
@@ -1942,11 +2099,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 28181
+            "price": 28181,
+            "productCode": "298"
           },
           {
             "thicknessInches": 8,
-            "price": 37580
+            "price": 37580,
+            "productCode": "299"
           },
           {
             "thicknessInches": 10,
@@ -1959,11 +2118,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 33817
+            "price": 33817,
+            "productCode": "300"
           },
           {
             "thicknessInches": 8,
-            "price": 45090
+            "price": 45090,
+            "productCode": "301"
           },
           {
             "thicknessInches": 10,
@@ -1976,11 +2137,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 20514
+            "price": 20514,
+            "productCode": "302"
           },
           {
             "thicknessInches": 8,
-            "price": 27348
+            "price": 27348,
+            "productCode": "303"
           },
           {
             "thicknessInches": 10,
@@ -2010,15 +2173,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 24289
+            "price": 24289,
+            "productCode": "306"
           },
           {
             "thicknessInches": 8,
-            "price": 32385
+            "price": 32385,
+            "productCode": "307"
           },
           {
             "thicknessInches": 10,
-            "price": 40482
+            "price": 40482,
+            "productCode": "304"
           }
         ]
       },
@@ -2027,15 +2193,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 29352
+            "price": 29352,
+            "productCode": "309"
           },
           {
             "thicknessInches": 8,
-            "price": 39141
+            "price": 39141,
+            "productCode": "310"
           },
           {
             "thicknessInches": 10,
-            "price": 48930
+            "price": 48930,
+            "productCode": "308"
           }
         ]
       },
@@ -2044,15 +2213,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 35223
+            "price": 35223,
+            "productCode": "312"
           },
           {
             "thicknessInches": 8,
-            "price": 46976
+            "price": 46976,
+            "productCode": "313"
           },
           {
             "thicknessInches": 10,
-            "price": 58717
+            "price": 58717,
+            "productCode": "311"
           }
         ]
       },
@@ -2061,11 +2233,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 20996
+            "price": 20996,
+            "productCode": "314"
           },
           {
             "thicknessInches": 8,
-            "price": 27999
+            "price": 27999,
+            "productCode": "315"
           },
           {
             "thicknessInches": 10,
@@ -2095,11 +2269,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 24861
+            "price": 24861,
+            "productCode": "316"
           },
           {
             "thicknessInches": 8,
-            "price": 33141
+            "price": 33141,
+            "productCode": "317"
           },
           {
             "thicknessInches": 10,
@@ -2112,11 +2288,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 30536
+            "price": 30536,
+            "productCode": "318"
           },
           {
             "thicknessInches": 8,
-            "price": 40715
+            "price": 40715,
+            "productCode": "319"
           },
           {
             "thicknessInches": 10,
@@ -2129,15 +2307,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 36642
+            "price": 36642,
+            "productCode": "321"
           },
           {
             "thicknessInches": 8,
-            "price": 48852
+            "price": 48852,
+            "productCode": "322"
           },
           {
             "thicknessInches": 10,
-            "price": 61062
+            "price": 61062,
+            "productCode": "320"
           }
         ]
       },
@@ -2180,7 +2361,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "inimai-std",
     "name": "NIM INIMAI POCKTED",
-      "category": "",
+    "category": "",
     "sourcePriceList": "INIMAI POCKETED",
     "sizes": [
       {
@@ -2188,11 +2369,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 18964
+            "price": 18964,
+            "productCode": "184"
           },
           {
             "thicknessInches": 8,
-            "price": 24091
+            "price": 24091,
+            "productCode": "185"
           },
           {
             "thicknessInches": 10,
@@ -2222,11 +2405,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 25504
+            "price": 25504,
+            "productCode": "186"
           },
           {
             "thicknessInches": 8,
-            "price": 32121
+            "price": 32121,
+            "productCode": "187"
           },
           {
             "thicknessInches": 10,
@@ -2239,11 +2424,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 32071
+            "price": 32071,
+            "productCode": "188"
           },
           {
             "thicknessInches": 8,
-            "price": 40151
+            "price": 40151,
+            "productCode": "189"
           },
           {
             "thicknessInches": 10,
@@ -2256,11 +2443,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 38599
+            "price": 38599,
+            "productCode": "190"
           },
           {
             "thicknessInches": 8,
-            "price": 48182
+            "price": 48182,
+            "productCode": "191"
           },
           {
             "thicknessInches": 10,
@@ -2273,11 +2462,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 19785
+            "price": 19785,
+            "productCode": "192"
           },
           {
             "thicknessInches": 8,
-            "price": 25100
+            "price": 25100,
+            "productCode": "193"
           },
           {
             "thicknessInches": 10,
@@ -2307,11 +2498,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 26603
+            "price": 26603,
+            "productCode": "194"
           },
           {
             "thicknessInches": 8,
-            "price": 33460
+            "price": 33460,
+            "productCode": "195"
           },
           {
             "thicknessInches": 10,
@@ -2324,15 +2517,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 33421
+            "price": 33421,
+            "productCode": "197"
           },
           {
             "thicknessInches": 8,
-            "price": 41831
+            "price": 41831,
+            "productCode": "198"
           },
           {
             "thicknessInches": 10,
-            "price": 51932
+            "price": 51932,
+            "productCode": "196"
           }
         ]
       },
@@ -2341,15 +2537,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 40240
+            "price": 40240,
+            "productCode": "200"
           },
           {
             "thicknessInches": 8,
-            "price": 50188
+            "price": 50188,
+            "productCode": "201"
           },
           {
             "thicknessInches": 10,
-            "price": 62322
+            "price": 62322,
+            "productCode": "199"
           }
         ]
       },
@@ -2358,11 +2557,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 20593
+            "price": 20593,
+            "productCode": "202"
           },
           {
             "thicknessInches": 8,
-            "price": 26099
+            "price": 26099,
+            "productCode": "203"
           },
           {
             "thicknessInches": 10,
@@ -2392,11 +2593,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 27689
+            "price": 27689,
+            "productCode": "204"
           },
           {
             "thicknessInches": 8,
-            "price": 34797
+            "price": 34797,
+            "productCode": "205"
           },
           {
             "thicknessInches": 10,
@@ -2409,11 +2612,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 34785
+            "price": 34785,
+            "productCode": "207"
           },
           {
             "thicknessInches": 8,
-            "price": 43497
+            "price": 43497,
+            "productCode": "208"
           },
           {
             "thicknessInches": 10,
@@ -2426,15 +2631,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 41868
+            "price": 41868,
+            "productCode": "210"
           },
           {
             "thicknessInches": 8,
-            "price": 52196
+            "price": 52196,
+            "productCode": "211"
           },
           {
             "thicknessInches": 10,
-            "price": 64810
+            "price": 64810,
+            "productCode": "209"
           }
         ]
       },
@@ -2477,7 +2685,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "inimai-mem",
     "name": "NIM INIMAI POCKTED MEMORY ET",
-      "category": "",
+    "category": "",
     "sourcePriceList": "INIMAI POCKETED",
     "sizes": [
       {
@@ -2485,11 +2693,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 21591
+            "price": 21591,
+            "productCode": "212"
           },
           {
             "thicknessInches": 8,
-            "price": 27248
+            "price": 27248,
+            "productCode": "213"
           },
           {
             "thicknessInches": 10,
@@ -2519,11 +2729,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 28787
+            "price": 28787,
+            "productCode": "214"
           },
           {
             "thicknessInches": 8,
-            "price": 36325
+            "price": 36325,
+            "productCode": "215"
           },
           {
             "thicknessInches": 10,
@@ -2536,11 +2748,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 35984
+            "price": 35984,
+            "productCode": "216"
           },
           {
             "thicknessInches": 8,
-            "price": 45416
+            "price": 45416,
+            "productCode": "217"
           },
           {
             "thicknessInches": 10,
@@ -2553,11 +2767,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 43182
+            "price": 43182,
+            "productCode": "1105"
           },
           {
             "thicknessInches": 8,
-            "price": 54494
+            "price": 54494,
+            "productCode": "1106"
           },
           {
             "thicknessInches": 10,
@@ -2570,11 +2786,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 22488
+            "price": 22488,
+            "productCode": "218"
           },
           {
             "thicknessInches": 8,
-            "price": 28383
+            "price": 28383,
+            "productCode": "219"
           },
           {
             "thicknessInches": 10,
@@ -2604,11 +2822,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 29987
+            "price": 29987,
+            "productCode": "220"
           },
           {
             "thicknessInches": 8,
-            "price": 37841
+            "price": 37841,
+            "productCode": "221"
           },
           {
             "thicknessInches": 10,
@@ -2621,15 +2841,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 37474
+            "price": 37474,
+            "productCode": "223"
           },
           {
             "thicknessInches": 8,
-            "price": 47311
+            "price": 47311,
+            "productCode": "224"
           },
           {
             "thicknessInches": 10,
-            "price": 60694
+            "price": 60694,
+            "productCode": "222"
           }
         ]
       },
@@ -2638,15 +2861,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 44974
+            "price": 44974,
+            "productCode": "226"
           },
           {
             "thicknessInches": 8,
-            "price": 56766
+            "price": 56766,
+            "productCode": "227"
           },
           {
             "thicknessInches": 10,
-            "price": 72827
+            "price": 72827,
+            "productCode": "225"
           }
         ]
       },
@@ -2655,11 +2881,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 23383
+            "price": 23383,
+            "productCode": "228"
           },
           {
             "thicknessInches": 8,
-            "price": 29520
+            "price": 29520,
+            "productCode": "229"
           },
           {
             "thicknessInches": 10,
@@ -2689,11 +2917,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 31186
+            "price": 31186,
+            "productCode": "230"
           },
           {
             "thicknessInches": 8,
-            "price": 39355
+            "price": 39355,
+            "productCode": "231"
           },
           {
             "thicknessInches": 10,
@@ -2706,15 +2936,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 38976
+            "price": 38976,
+            "productCode": "232"
           },
           {
             "thicknessInches": 8,
-            "price": 49192
+            "price": 49192,
+            "productCode": "233"
           },
           {
             "thicknessInches": 10,
-            "price": 63118
+            "price": 63118,
+            "productCode": "206"
           }
         ]
       },
@@ -2723,15 +2956,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 46780
+            "price": 46780,
+            "productCode": "235"
           },
           {
             "thicknessInches": 8,
-            "price": 59039
+            "price": 59039,
+            "productCode": "236"
           },
           {
             "thicknessInches": 10,
-            "price": 75744
+            "price": 75744,
+            "productCode": "234"
           }
         ]
       },
@@ -2774,7 +3010,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "inimai-lat",
     "name": "NIM INIMAI POCKTED LATEX ET",
-      "category": "",
+    "category": "",
     "sourcePriceList": "INIMAI POCKETED",
     "sizes": [
       {
@@ -2782,11 +3018,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 28788
+            "price": 28788,
+            "productCode": "1066"
           },
           {
             "thicknessInches": 8,
-            "price": 36330
+            "price": 36330,
+            "productCode": "1067"
           },
           {
             "thicknessInches": 10,
@@ -2816,11 +3054,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 38384
+            "price": 38384,
+            "productCode": "1068"
           },
           {
             "thicknessInches": 8,
-            "price": 48434
+            "price": 48434,
+            "productCode": "1069"
           },
           {
             "thicknessInches": 10,
@@ -2833,11 +3073,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 47979
+            "price": 47979,
+            "productCode": "1070"
           },
           {
             "thicknessInches": 8,
-            "price": 60556
+            "price": 60556,
+            "productCode": "1071"
           },
           {
             "thicknessInches": 10,
@@ -2850,11 +3092,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 57576
+            "price": 57576,
+            "productCode": "1072"
           },
           {
             "thicknessInches": 8,
-            "price": 72659
+            "price": 72659,
+            "productCode": "1073"
           },
           {
             "thicknessInches": 10,
@@ -2867,11 +3111,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 29984
+            "price": 29984,
+            "productCode": "1074"
           },
           {
             "thicknessInches": 8,
-            "price": 37845
+            "price": 37845,
+            "productCode": "1075"
           },
           {
             "thicknessInches": 10,
@@ -2901,11 +3147,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 39984
+            "price": 39984,
+            "productCode": "1076"
           },
           {
             "thicknessInches": 8,
-            "price": 50455
+            "price": 50455,
+            "productCode": "1077"
           },
           {
             "thicknessInches": 10,
@@ -2918,15 +3166,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 49966
+            "price": 49966,
+            "productCode": "1079"
           },
           {
             "thicknessInches": 8,
-            "price": 63082
+            "price": 63082,
+            "productCode": "1080"
           },
           {
             "thicknessInches": 10,
-            "price": 80926
+            "price": 80926,
+            "productCode": "1078"
           }
         ]
       },
@@ -2935,15 +3186,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 59966
+            "price": 59966,
+            "productCode": "1082"
           },
           {
             "thicknessInches": 8,
-            "price": 75689
+            "price": 75689,
+            "productCode": "1083"
           },
           {
             "thicknessInches": 10,
-            "price": 97104
+            "price": 97104,
+            "productCode": "1081"
           }
         ]
       },
@@ -2952,11 +3206,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 31178
+            "price": 31178,
+            "productCode": "1084"
           },
           {
             "thicknessInches": 8,
-            "price": 39360
+            "price": 39360,
+            "productCode": "1085"
           },
           {
             "thicknessInches": 10,
@@ -2986,11 +3242,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 41582
+            "price": 41582,
+            "productCode": "1086"
           },
           {
             "thicknessInches": 8,
-            "price": 52474
+            "price": 52474,
+            "productCode": "1087"
           },
           {
             "thicknessInches": 10,
@@ -3003,11 +3261,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 51969
+            "price": 51969,
+            "productCode": "1088"
           },
           {
             "thicknessInches": 8,
-            "price": 65590
+            "price": 65590,
+            "productCode": "1089"
           },
           {
             "thicknessInches": 10,
@@ -3020,15 +3280,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 62373
+            "price": 62373,
+            "productCode": "1091"
           },
           {
             "thicknessInches": 8,
-            "price": 78720
+            "price": 78720,
+            "productCode": "1092"
           },
           {
             "thicknessInches": 10,
-            "price": 100993
+            "price": 100993,
+            "productCode": "1090"
           }
         ]
       },
@@ -3071,7 +3334,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "anandham-memory",
     "name": "NIM ANANDHAM FOAM MEM",
-      "category": "",
+    "category": "",
     "sourcePriceList": "ANANDHAM MEMORY FOAM",
     "sizes": [
       {
@@ -3079,11 +3342,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 21605
+            "price": 21605,
+            "productCode": "323"
           },
           {
             "thicknessInches": 8,
-            "price": 28598
+            "price": 28598,
+            "productCode": "324"
           }
         ]
       },
@@ -3092,11 +3357,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 29262
+            "price": 29262,
+            "productCode": "325"
           },
           {
             "thicknessInches": 8,
-            "price": 36577
+            "price": 36577,
+            "productCode": "326"
           }
         ]
       },
@@ -3105,11 +3372,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 34426
+            "price": 34426,
+            "productCode": "327"
           },
           {
             "thicknessInches": 8,
-            "price": 43037
+            "price": 43037,
+            "productCode": "328"
           }
         ]
       },
@@ -3118,11 +3387,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 23831
+            "price": 23831,
+            "productCode": "329"
           },
           {
             "thicknessInches": 8,
-            "price": 29791
+            "price": 29791,
+            "productCode": "330"
           }
         ]
       },
@@ -3144,11 +3415,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 30480
+            "price": 30480,
+            "productCode": "331"
           },
           {
             "thicknessInches": 8,
-            "price": 38100
+            "price": 38100,
+            "productCode": "332"
           }
         ]
       },
@@ -3157,11 +3430,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 35864
+            "price": 35864,
+            "productCode": "333"
           },
           {
             "thicknessInches": 8,
-            "price": 44831
+            "price": 44831,
+            "productCode": "334"
           }
         ]
       },
@@ -3170,11 +3445,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 41032
+            "price": 41032,
+            "productCode": "335"
           },
           {
             "thicknessInches": 8,
-            "price": 51290
+            "price": 51290,
+            "productCode": "336"
           }
         ]
       },
@@ -3183,11 +3460,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 37297
+            "price": 37297,
+            "productCode": "338"
           },
           {
             "thicknessInches": 8,
-            "price": 46623
+            "price": 46623,
+            "productCode": "339"
           }
         ]
       },
@@ -3196,11 +3475,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 42493
+            "price": 42493,
+            "productCode": "341"
           },
           {
             "thicknessInches": 8,
-            "price": 53119
+            "price": 53119,
+            "productCode": "342"
           }
         ]
       }
@@ -3209,7 +3490,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "anandham-latex",
     "name": "NIM ANANDHAM FOAM LATEX",
-      "category": "",
+    "category": "",
     "sourcePriceList": "ANANDHAM LATEX FOAM",
     "sizes": [
       {
@@ -3217,11 +3498,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 27878
+            "price": 27878,
+            "productCode": "343"
           },
           {
             "thicknessInches": 8,
-            "price": 34852
+            "price": 34852,
+            "productCode": "344"
           }
         ]
       },
@@ -3230,11 +3513,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 35660
+            "price": 35660,
+            "productCode": "345"
           },
           {
             "thicknessInches": 8,
-            "price": 44575
+            "price": 44575,
+            "productCode": "346"
           }
         ]
       },
@@ -3243,11 +3528,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 41954
+            "price": 41954,
+            "productCode": "347"
           },
           {
             "thicknessInches": 8,
-            "price": 52447
+            "price": 52447,
+            "productCode": "348"
           }
         ]
       },
@@ -3256,11 +3543,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 29042
+            "price": 29042,
+            "productCode": "349"
           },
           {
             "thicknessInches": 8,
-            "price": 36305
+            "price": 36305,
+            "productCode": "350"
           }
         ]
       },
@@ -3282,11 +3571,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 37145
+            "price": 37145,
+            "productCode": "351"
           },
           {
             "thicknessInches": 8,
-            "price": 46432
+            "price": 46432,
+            "productCode": "352"
           }
         ]
       },
@@ -3295,11 +3586,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 43704
+            "price": 43704,
+            "productCode": "354"
           },
           {
             "thicknessInches": 8,
-            "price": 54633
+            "price": 54633,
+            "productCode": "355"
           }
         ]
       },
@@ -3308,11 +3601,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 50005
+            "price": 50005,
+            "productCode": "356"
           },
           {
             "thicknessInches": 8,
-            "price": 62506
+            "price": 62506,
+            "productCode": "357"
           }
         ]
       },
@@ -3321,11 +3616,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 45453
+            "price": 45453,
+            "productCode": "358"
           },
           {
             "thicknessInches": 8,
-            "price": 56818
+            "price": 56818,
+            "productCode": "359"
           }
         ]
       },
@@ -3334,11 +3631,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 51785
+            "price": 51785,
+            "productCode": "360"
           },
           {
             "thicknessInches": 8,
-            "price": 64734
+            "price": 64734,
+            "productCode": "361"
           }
         ]
       }
@@ -3347,7 +3646,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "supersleep-single-joy",
     "name": "NIM SU.SL S/JOY",
-      "category": "",
+    "category": "",
     "sourcePriceList": "SUPER SLEEP",
     "sizes": [
       {
@@ -3355,15 +3654,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 11470
+            "price": 11470,
+            "productCode": "113"
           },
           {
             "thicknessInches": 5,
-            "price": 12219
+            "price": 12219,
+            "productCode": "114"
           },
           {
             "thicknessInches": 6,
-            "price": 13689
+            "price": 13689,
+            "productCode": "115"
           }
         ]
       },
@@ -3372,15 +3674,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 13689
+            "price": 13689,
+            "productCode": "116"
           },
           {
             "thicknessInches": 5,
-            "price": 16657
+            "price": 16657,
+            "productCode": "117"
           },
           {
             "thicknessInches": 6,
-            "price": 17767
+            "price": 17767,
+            "productCode": "118"
           }
         ]
       },
@@ -3389,15 +3694,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 15989
+            "price": 15989,
+            "productCode": "135"
           },
           {
             "thicknessInches": 5,
-            "price": 17767
+            "price": 17767,
+            "productCode": "136"
           },
           {
             "thicknessInches": 6,
-            "price": 19892
+            "price": 19892,
+            "productCode": "137"
           }
         ]
       },
@@ -3406,15 +3714,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 12219
+            "price": 12219,
+            "productCode": "119"
           },
           {
             "thicknessInches": 5,
-            "price": 12954
+            "price": 12954,
+            "productCode": "120"
           },
           {
             "thicknessInches": 6,
-            "price": 14800
+            "price": 14800,
+            "productCode": "121"
           }
         ]
       },
@@ -3440,15 +3751,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 14800
+            "price": 14800,
+            "productCode": "122"
           },
           {
             "thicknessInches": 5,
-            "price": 17031
+            "price": 17031,
+            "productCode": "123"
           },
           {
             "thicknessInches": 6,
-            "price": 18502
+            "price": 18502,
+            "productCode": "124"
           }
         ]
       },
@@ -3457,15 +3771,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 16657
+            "price": 16657,
+            "productCode": "125"
           },
           {
             "thicknessInches": 5,
-            "price": 18502
+            "price": 18502,
+            "productCode": "126"
           },
           {
             "thicknessInches": 6,
-            "price": 20935
+            "price": 20935,
+            "productCode": "127"
           }
         ]
       },
@@ -3474,15 +3791,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 19010
+            "price": 19010,
+            "productCode": "128"
           },
           {
             "thicknessInches": 5,
-            "price": 21804
+            "price": 21804,
+            "productCode": "129"
           },
           {
             "thicknessInches": 6,
-            "price": 24839
+            "price": 24839,
+            "productCode": "130"
           }
         ]
       },
@@ -3491,15 +3811,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 17325
+            "price": 17325,
+            "productCode": "131"
           },
           {
             "thicknessInches": 5,
-            "price": 19251
+            "price": 19251,
+            "productCode": "138"
           },
           {
             "thicknessInches": 6,
-            "price": 21550
+            "price": 21550,
+            "productCode": "139"
           }
         ]
       },
@@ -3508,15 +3831,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 20361
+            "price": 20361,
+            "productCode": "132"
           },
           {
             "thicknessInches": 5,
-            "price": 22486
+            "price": 22486,
+            "productCode": "133"
           },
           {
             "thicknessInches": 6,
-            "price": 25615
+            "price": 25615,
+            "productCode": "134"
           }
         ]
       }
@@ -3525,7 +3851,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "supersleep-double-joy",
     "name": "NIM SU.SL D/JOY",
-      "category": "",
+    "category": "",
     "sourcePriceList": "SUPER SLEEP",
     "sizes": [
       {
@@ -3533,15 +3859,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 12604
+            "price": 12604,
+            "productCode": "1459"
           },
           {
             "thicknessInches": 5,
-            "price": 13427
+            "price": 13427,
+            "productCode": "1438"
           },
           {
             "thicknessInches": 6,
-            "price": 15043
+            "price": 15043,
+            "productCode": "1449"
           }
         ]
       },
@@ -3550,15 +3879,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 15043
+            "price": 15043,
+            "productCode": "1460"
           },
           {
             "thicknessInches": 5,
-            "price": 18304
+            "price": 18304,
+            "productCode": "1439"
           },
           {
             "thicknessInches": 6,
-            "price": 19524
+            "price": 19524,
+            "productCode": "1450"
           }
         ]
       },
@@ -3567,15 +3899,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 17570
+            "price": 17570,
+            "productCode": "1464"
           },
           {
             "thicknessInches": 5,
-            "price": 19524
+            "price": 19524,
+            "productCode": "1443"
           },
           {
             "thicknessInches": 6,
-            "price": 21859
+            "price": 21859,
+            "productCode": "1454"
           }
         ]
       },
@@ -3584,15 +3919,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 13427
+            "price": 13427,
+            "productCode": "1462"
           },
           {
             "thicknessInches": 5,
-            "price": 14235
+            "price": 14235,
+            "productCode": "1441"
           },
           {
             "thicknessInches": 6,
-            "price": 16263
+            "price": 16263,
+            "productCode": "1452"
           }
         ]
       },
@@ -3618,15 +3956,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 16263
+            "price": 16263,
+            "productCode": "1463"
           },
           {
             "thicknessInches": 5,
-            "price": 18716
+            "price": 18716,
+            "productCode": "1442"
           },
           {
             "thicknessInches": 6,
-            "price": 20331
+            "price": 20331,
+            "productCode": "1453"
           }
         ]
       },
@@ -3635,15 +3976,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 18304
+            "price": 18304,
+            "productCode": "1465"
           },
           {
             "thicknessInches": 5,
-            "price": 20331
+            "price": 20331,
+            "productCode": "1444"
           },
           {
             "thicknessInches": 6,
-            "price": 23005
+            "price": 23005,
+            "productCode": "1455"
           }
         ]
       },
@@ -3652,15 +3996,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 20890
+            "price": 20890,
+            "productCode": "1467"
           },
           {
             "thicknessInches": 5,
-            "price": 23961
+            "price": 23961,
+            "productCode": "1446"
           },
           {
             "thicknessInches": 6,
-            "price": 27296
+            "price": 27296,
+            "productCode": "1457"
           }
         ]
       },
@@ -3669,15 +4016,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 19040
+            "price": 19040,
+            "productCode": "1466"
           },
           {
             "thicknessInches": 5,
-            "price": 21155
+            "price": 21155,
+            "productCode": "1445"
           },
           {
             "thicknessInches": 6,
-            "price": 23682
+            "price": 23682,
+            "productCode": "1456"
           }
         ]
       },
@@ -3686,15 +4036,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 22372
+            "price": 22372,
+            "productCode": "1468"
           },
           {
             "thicknessInches": 5,
-            "price": 24710
+            "price": 24710,
+            "productCode": "1447"
           },
           {
             "thicknessInches": 6,
-            "price": 28148
+            "price": 28148,
+            "productCode": "1487"
           }
         ]
       }
@@ -3703,7 +4056,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "supersleep-single-anbu",
     "name": "NIM SU.SL S/ANBU",
-      "category": "",
+    "category": "",
     "sourcePriceList": "SUPER SLEEP",
     "sizes": [
       {
@@ -3711,15 +4064,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 12257
+            "price": 12257,
+            "productCode": "140"
           },
           {
             "thicknessInches": 5,
-            "price": 13308
+            "price": 13308,
+            "productCode": "141"
           },
           {
             "thicknessInches": 6,
-            "price": 14357
+            "price": 14357,
+            "productCode": "142"
           }
         ]
       },
@@ -3728,15 +4084,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 15054
+            "price": 15054,
+            "productCode": "143"
           },
           {
             "thicknessInches": 5,
-            "price": 17508
+            "price": 17508,
+            "productCode": "144"
           },
           {
             "thicknessInches": 6,
-            "price": 18911
+            "price": 18911,
+            "productCode": "145"
           }
         ]
       },
@@ -3745,15 +4104,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 17482
+            "price": 17482,
+            "productCode": "163"
           },
           {
             "thicknessInches": 5,
-            "price": 18077
+            "price": 18077,
+            "productCode": "164"
           },
           {
             "thicknessInches": 6,
-            "price": 21517
+            "price": 21517,
+            "productCode": "165"
           }
         ]
       },
@@ -3762,15 +4124,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 12954
+            "price": 12954,
+            "productCode": "146"
           },
           {
             "thicknessInches": 5,
-            "price": 14003
+            "price": 14003,
+            "productCode": "147"
           },
           {
             "thicknessInches": 6,
-            "price": 15762
+            "price": 15762,
+            "productCode": "148"
           }
         ]
       },
@@ -3796,15 +4161,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 16103
+            "price": 16103,
+            "productCode": "149"
           },
           {
             "thicknessInches": 5,
-            "price": 17862
+            "price": 17862,
+            "productCode": "150"
           },
           {
             "thicknessInches": 6,
-            "price": 19608
+            "price": 19608,
+            "productCode": "151"
           }
         ]
       },
@@ -3813,15 +4181,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 18216
+            "price": 18216,
+            "productCode": "152"
           },
           {
             "thicknessInches": 5,
-            "price": 20657
+            "price": 20657,
+            "productCode": "153"
           },
           {
             "thicknessInches": 6,
-            "price": 22416
+            "price": 22416,
+            "productCode": "154"
           }
         ]
       },
@@ -3830,15 +4201,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 21011
+            "price": 21011,
+            "productCode": "155"
           },
           {
             "thicknessInches": 5,
-            "price": 24516
+            "price": 24516,
+            "productCode": "156"
           },
           {
             "thicknessInches": 6,
-            "price": 26970
+            "price": 26970,
+            "productCode": "157"
           }
         ]
       },
@@ -3847,15 +4221,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 18937
+            "price": 18937,
+            "productCode": "166"
           },
           {
             "thicknessInches": 5,
-            "price": 21492
+            "price": 21492,
+            "productCode": "167"
           },
           {
             "thicknessInches": 6,
-            "price": 23314
+            "price": 23314,
+            "productCode": "158"
           }
         ]
       },
@@ -3864,15 +4241,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 22416
+            "price": 22416,
+            "productCode": "159"
           },
           {
             "thicknessInches": 5,
-            "price": 26262
+            "price": 26262,
+            "productCode": "160"
           },
           {
             "thicknessInches": 6,
-            "price": 28362
+            "price": 28362,
+            "productCode": "161"
           }
         ]
       }
@@ -3881,7 +4261,7 @@ export const MATTRESS_DATA: MattressModel[] = [
   {
     "id": "supersleep-double-anbu",
     "name": "NIM SU.SL D/ANBU",
-      "category": "",
+    "category": "",
     "sourcePriceList": "SUPER SLEEP",
     "sizes": [
       {
@@ -3889,15 +4269,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 13180
+            "price": 13180,
+            "productCode": "1378"
           },
           {
             "thicknessInches": 5,
-            "price": 14309
+            "price": 14309,
+            "productCode": "1357"
           },
           {
             "thicknessInches": 6,
-            "price": 15438
+            "price": 15438,
+            "productCode": "1368"
           }
         ]
       },
@@ -3906,15 +4289,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 16187
+            "price": 16187,
+            "productCode": "1379"
           },
           {
             "thicknessInches": 5,
-            "price": 18825
+            "price": 18825,
+            "productCode": "1358"
           },
           {
             "thicknessInches": 6,
-            "price": 20335
+            "price": 20335,
+            "productCode": "1369"
           }
         ]
       },
@@ -3923,15 +4309,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 18797
+            "price": 18797,
+            "productCode": "1383"
           },
           {
             "thicknessInches": 5,
-            "price": 19438
+            "price": 19438,
+            "productCode": "1470"
           },
           {
             "thicknessInches": 6,
-            "price": 23137
+            "price": 23137,
+            "productCode": "1476"
           }
         ]
       },
@@ -3940,15 +4329,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 13929
+            "price": 13929,
+            "productCode": "1381"
           },
           {
             "thicknessInches": 5,
-            "price": 15057
+            "price": 15057,
+            "productCode": "1360"
           },
           {
             "thicknessInches": 6,
-            "price": 16948
+            "price": 16948,
+            "productCode": "1371"
           }
         ]
       },
@@ -3974,15 +4366,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 17315
+            "price": 17315,
+            "productCode": "1382"
           },
           {
             "thicknessInches": 5,
-            "price": 19207
+            "price": 19207,
+            "productCode": "1469"
           },
           {
             "thicknessInches": 6,
-            "price": 21084
+            "price": 21084,
+            "productCode": "1475"
           }
         ]
       },
@@ -3991,15 +4386,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 19587
+            "price": 19587,
+            "productCode": "1384"
           },
           {
             "thicknessInches": 5,
-            "price": 22212
+            "price": 22212,
+            "productCode": "1471"
           },
           {
             "thicknessInches": 6,
-            "price": 24103
+            "price": 24103,
+            "productCode": "1477"
           }
         ]
       },
@@ -4008,15 +4406,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 22592
+            "price": 22592,
+            "productCode": "1386"
           },
           {
             "thicknessInches": 5,
-            "price": 26362
+            "price": 26362,
+            "productCode": "1473"
           },
           {
             "thicknessInches": 6,
-            "price": 29000
+            "price": 29000,
+            "productCode": "1376"
           }
         ]
       },
@@ -4025,15 +4426,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 20363
+            "price": 20363,
+            "productCode": "1385"
           },
           {
             "thicknessInches": 5,
-            "price": 23110
+            "price": 23110,
+            "productCode": "1472"
           },
           {
             "thicknessInches": 6,
-            "price": 25069
+            "price": 25069,
+            "productCode": "1478"
           }
         ]
       },
@@ -4042,15 +4446,18 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 4,
-            "price": 24103
+            "price": 24103,
+            "productCode": "1387"
           },
           {
             "thicknessInches": 5,
-            "price": 28238
+            "price": 28238,
+            "productCode": "1474"
           },
           {
             "thicknessInches": 6,
-            "price": 30497
+            "price": 30497,
+            "productCode": "1488"
           }
         ]
       }
@@ -4093,7 +4500,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 66168
+            "price": 66168,
+            "productCode": "373"
           },
           {
             "thicknessInches": 8,
@@ -4158,11 +4566,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 68925
+            "price": 68925,
+            "productCode": "374"
           },
           {
             "thicknessInches": 8,
-            "price": 91875
+            "price": 91875,
+            "productCode": "375"
           }
         ]
       },
@@ -4171,11 +4581,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 86156
+            "price": 86156,
+            "productCode": "376"
           },
           {
             "thicknessInches": 8,
-            "price": 114843
+            "price": 114843,
+            "productCode": "377"
           }
         ]
       },
@@ -4184,11 +4596,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 103388
+            "price": 103388,
+            "productCode": "378"
           },
           {
             "thicknessInches": 8,
-            "price": 137812
+            "price": 137812,
+            "productCode": "379"
           }
         ]
       },
@@ -4223,11 +4637,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 71682
+            "price": 71682,
+            "productCode": "380"
           },
           {
             "thicknessInches": 8,
-            "price": 95550
+            "price": 95550,
+            "productCode": "381"
           }
         ]
       },
@@ -4236,11 +4652,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 89603
+            "price": 89603,
+            "productCode": "382"
           },
           {
             "thicknessInches": 8,
-            "price": 119437
+            "price": 119437,
+            "productCode": "383"
           }
         ]
       },
@@ -4249,11 +4667,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 107523
+            "price": 107523,
+            "productCode": "384"
           },
           {
             "thicknessInches": 8,
-            "price": 143325
+            "price": 143325,
+            "productCode": "385"
           }
         ]
       },
@@ -4296,7 +4716,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 39168
+            "price": 39168,
+            "productCode": "362"
           },
           {
             "thicknessInches": 8,
@@ -4322,7 +4743,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 52224
+            "price": 52224,
+            "productCode": "363"
           },
           {
             "thicknessInches": 8,
@@ -4361,11 +4783,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 40800
+            "price": 40800,
+            "productCode": "364"
           },
           {
             "thicknessInches": 8,
-            "price": 54400
+            "price": 54400,
+            "productCode": "365"
           }
         ]
       },
@@ -4387,7 +4811,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 54400
+            "price": 54400,
+            "productCode": "366"
           },
           {
             "thicknessInches": 8,
@@ -4400,11 +4825,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 68000
+            "price": 68000,
+            "productCode": "367"
           },
           {
             "thicknessInches": 8,
-            "price": 90666
+            "price": 90666,
+            "productCode": "368"
           }
         ]
       },
@@ -4413,11 +4840,13 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 81600
+            "price": 81600,
+            "productCode": "369"
           },
           {
             "thicknessInches": 8,
-            "price": 108800
+            "price": 108800,
+            "productCode": "370"
           }
         ]
       },
@@ -4465,7 +4894,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 70720
+            "price": 70720,
+            "productCode": "371"
           },
           {
             "thicknessInches": 8,
@@ -4478,7 +4908,8 @@ export const MATTRESS_DATA: MattressModel[] = [
         "thicknessPrices": [
           {
             "thicknessInches": 6,
-            "price": 84864
+            "price": 84864,
+            "productCode": "372"
           },
           {
             "thicknessInches": 8,
